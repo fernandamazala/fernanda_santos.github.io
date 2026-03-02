@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfólio – Fernanda</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --text: #1f2933;
+      --muted: #6b7280;
+      --accent: #2563eb;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      margin-left: 16px;
+      text-decoration: none;
+      color: var(--muted);
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    .hero {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      max-width: 600px;
+      color: var(--muted);
+    }
+    .section {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    }
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 6px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Fernanda</strong> · Dados & IA</div>
+    <nav>
+      <a href="#projetos">Projetos</a>
+      <a href="#dashboards">Dashboards</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Transformando dados em decisões.</h1>
+    <p>
+      Sou Fernanda, profissional de dados focada em criar dashboards, aplicações e soluções com IA
+      que geram impacto real no negócio.
+    </p>
+  </section>
+
+  <section class="section" id="projetos">
+    <h2>Projetos em destaque</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Dashboard de Vendas</h3>
+        <p>Dashboard interativo para monitorar KPIs de vendas, churn e receita recorrente.</p>
+        <a href="LINK_DASHBOARD" target="_blank">Ver dashboard</a> ·
+        <a href="LINK_GITHUB" target="_blank">Ver código</a>
+      </div>
+      <div class="card">
+        <h3>App de Previsão</h3>
+        <p>Aplicativo com modelo de machine learning para previsão de demanda semanal.</p>
+        <a href="LINK_APP" target="_blank">Abrir app</a> ·
+        <a href="LINK_GITHUB" target="_blank">Ver código</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>
+      Aqui você pode contar sua trajetória, tecnologias que domina, áreas de interesse (BI, IA, Analytics),
+      certificações e o tipo de desafio que está buscando.
+    </p>
+  </section>
+
+  <section class="section" id="contato">
+    <h2>Contato</h2>
+    <p>
+      GitHub: <a href="LINK_GITHUB" target="_blank">seu-usuario</a><br />
+      LinkedIn: <a href="LINK_LINKEDIN" target="_blank">seu-linkedin</a><br />
+      E-mail: seuemail@exemplo.com
+    </p>
+  </section>
+</body>
+</html>
